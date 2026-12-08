@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:07:52.364Z",
+  "generatedAt": "2026-12-08T23:38:06.794Z",
   "season": 2026,
   "league": {
     "id": "1670450262",
@@ -9,7 +9,7 @@
     "regularSeasonWeeks": 13,
     "playoffTeamCount": 4,
     "playoffSeedingRule": "TOTAL_POINTS_SCORED",
-    "currentWeek": 13,
+    "currentWeek": 14,
     "seasonStarted": true,
     "draft": {
       "date": "2026-09-01T01:00:00.000Z",
@@ -1004,13 +1004,13 @@
       "ownerHandle": "Colonel Sanders College Commander",
       "bio": null,
       "record": {
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pointsFor": 1802.1,
-        "pointsAgainst": 1430,
+        "pointsFor": 1900.1,
+        "pointsAgainst": 1486.9,
         "streakType": "WIN",
-        "streakLength": 3
+        "streakLength": 4
       },
       "rank": 2,
       "roster": [
@@ -1020,7 +1020,7 @@
           "proTeam": "DET",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Trey McBride",
@@ -1155,22 +1155,22 @@
       "bio": null,
       "record": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pointsFor": 1381.7,
-        "pointsAgainst": 1355.1,
-        "streakType": "WIN",
-        "streakLength": 2
+        "pointsFor": 1484,
+        "pointsAgainst": 1503.9,
+        "streakType": "LOSS",
+        "streakLength": 1
       },
-      "rank": 6,
+      "rank": 8,
       "roster": [
         {
-          "name": "Malik Nabers",
+          "name": "Chris Olave",
           "pos": "WR",
-          "proTeam": "NYG",
+          "proTeam": "NO",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "George Kittle",
@@ -1185,14 +1185,6 @@
           "pos": "QB",
           "proTeam": "SF",
           "slot": "QB",
-          "starter": true,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "name": "Jadarian Price",
-          "pos": "RB",
-          "proTeam": "SEA",
-          "slot": "RB",
           "starter": true,
           "injury": null
         },
@@ -1210,7 +1202,23 @@
           "proTeam": "PHI",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
+        },
+        {
+          "name": "David Montgomery",
+          "pos": "RB",
+          "proTeam": "HOU",
+          "slot": "RB",
+          "starter": true,
+          "injury": null
+        },
+        {
+          "name": "Fernando Mendoza",
+          "pos": "QB",
+          "proTeam": "LV",
+          "slot": "OP",
+          "starter": true,
+          "injury": null
         },
         {
           "name": "Rhamondre Stevenson",
@@ -1225,14 +1233,6 @@
           "pos": "D/ST",
           "proTeam": "LAC",
           "slot": "D/ST",
-          "starter": true,
-          "injury": null
-        },
-        {
-          "name": "Joe Milton III",
-          "pos": "QB",
-          "proTeam": "PHI",
-          "slot": "OP",
           "starter": true,
           "injury": null
         },
@@ -1253,9 +1253,9 @@
           "injury": "INJURY_RESERVE"
         },
         {
-          "name": "Chris Olave",
+          "name": "Malik Nabers",
           "pos": "WR",
-          "proTeam": "NO",
+          "proTeam": "NYG",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1269,12 +1269,12 @@
           "injury": null
         },
         {
-          "name": "David Montgomery",
+          "name": "Jadarian Price",
           "pos": "RB",
-          "proTeam": "HOU",
+          "proTeam": "SEA",
           "slot": "BE",
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "name": "Alvin Kamara",
@@ -1285,17 +1285,17 @@
           "injury": null
         },
         {
-          "name": "Fernando Mendoza",
-          "pos": "QB",
-          "proTeam": "LV",
+          "name": "Josh Downs",
+          "pos": "WR",
+          "proTeam": "KC",
           "slot": "BE",
           "starter": false,
           "injury": null
         },
         {
-          "name": "Josh Downs",
-          "pos": "WR",
-          "proTeam": "KC",
+          "name": "Joe Milton III",
+          "pos": "QB",
+          "proTeam": "PHI",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1313,11 +1313,11 @@
       "bio": null,
       "record": {
         "wins": 8,
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
-        "pointsFor": 1573.6,
-        "pointsAgainst": 1472.3,
-        "streakType": "WIN",
+        "pointsFor": 1701,
+        "pointsAgainst": 1630,
+        "streakType": "LOSS",
         "streakLength": 1
       },
       "rank": 3,
@@ -1326,9 +1326,9 @@
           "name": "Joe Burrow",
           "pos": "QB",
           "proTeam": "CIN",
-          "slot": "OP",
+          "slot": "QB",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Christian McCaffrey",
@@ -1342,15 +1342,7 @@
           "name": "Trevor Lawrence",
           "pos": "QB",
           "proTeam": "JAX",
-          "slot": "QB",
-          "starter": true,
-          "injury": null
-        },
-        {
-          "name": "Garrett Wilson",
-          "pos": "WR",
-          "proTeam": "NYJ",
-          "slot": "WR",
+          "slot": "OP",
           "starter": true,
           "injury": null
         },
@@ -1360,13 +1352,21 @@
           "proTeam": "TEN",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "T.J. Hockenson",
           "pos": "TE",
           "proTeam": "MIN",
           "slot": "TE",
+          "starter": true,
+          "injury": null
+        },
+        {
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "proTeam": "WSH",
+          "slot": "WR",
           "starter": true,
           "injury": null
         },
@@ -1379,18 +1379,18 @@
           "injury": null
         },
         {
-          "name": "Matt Gay",
-          "pos": "K",
-          "proTeam": "LV",
-          "slot": "K",
-          "starter": true,
-          "injury": null
-        },
-        {
           "name": "Steelers D/ST",
           "pos": "D/ST",
           "proTeam": "PIT",
           "slot": "D/ST",
+          "starter": true,
+          "injury": null
+        },
+        {
+          "name": "Drew Stevens",
+          "pos": "K",
+          "proTeam": "WSH",
+          "slot": "K",
           "starter": true,
           "injury": null
         },
@@ -1411,6 +1411,14 @@
           "injury": null
         },
         {
+          "name": "Garrett Wilson",
+          "pos": "WR",
+          "proTeam": "NYJ",
+          "slot": "BE",
+          "starter": false,
+          "injury": null
+        },
+        {
           "name": "Michael Wilson",
           "pos": "WR",
           "proTeam": "ARI",
@@ -1422,14 +1430,6 @@
           "name": "Aaron Jones Sr.",
           "pos": "RB",
           "proTeam": "MIN",
-          "slot": "BE",
-          "starter": false,
-          "injury": null
-        },
-        {
-          "name": "Stefon Diggs",
-          "pos": "WR",
-          "proTeam": "WSH",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1470,15 +1470,15 @@
       "ownerHandle": null,
       "bio": null,
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 1271.5,
-        "pointsAgainst": 1384.7,
-        "streakType": "LOSS",
-        "streakLength": 2
+        "pointsFor": 1429.2,
+        "pointsAgainst": 1512.1,
+        "streakType": "WIN",
+        "streakLength": 1
       },
-      "rank": 7,
+      "rank": 5,
       "roster": [
         {
           "name": "Justin Jefferson",
@@ -1494,7 +1494,15 @@
           "proTeam": "LV",
           "slot": "TE",
           "starter": true,
-          "injury": "OUT"
+          "injury": "QUESTIONABLE"
+        },
+        {
+          "name": "Justin Herbert",
+          "pos": "QB",
+          "proTeam": "LAC",
+          "slot": "QB",
+          "starter": true,
+          "injury": null
         },
         {
           "name": "Travis Etienne Jr.",
@@ -1503,14 +1511,6 @@
           "slot": "RB",
           "starter": true,
           "injury": null
-        },
-        {
-          "name": "Cam Skattebo",
-          "pos": "RB",
-          "proTeam": "NYG",
-          "slot": "RB",
-          "starter": true,
-          "injury": "QUESTIONABLE"
         },
         {
           "name": "Rams D/ST",
@@ -1526,20 +1526,12 @@
           "proTeam": "GB",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Jordan Love",
           "pos": "QB",
           "proTeam": "GB",
-          "slot": "QB",
-          "starter": true,
-          "injury": null
-        },
-        {
-          "name": "Jacory Croskey-Merritt",
-          "pos": "RB",
-          "proTeam": "WSH",
           "slot": "OP",
           "starter": true,
           "injury": null
@@ -1553,6 +1545,14 @@
           "injury": null
         },
         {
+          "name": "Saquon Barkley",
+          "pos": "RB",
+          "proTeam": "PHI",
+          "slot": "RB",
+          "starter": true,
+          "injury": null
+        },
+        {
           "name": "Puka Nacua",
           "pos": "WR",
           "proTeam": "LAR",
@@ -1561,17 +1561,17 @@
           "injury": "INJURY_RESERVE"
         },
         {
-          "name": "Justin Herbert",
-          "pos": "QB",
-          "proTeam": "LAC",
+          "name": "Cam Skattebo",
+          "pos": "RB",
+          "proTeam": "NYG",
           "slot": "BE",
           "starter": false,
           "injury": "QUESTIONABLE"
         },
         {
-          "name": "Kenyon Sadiq",
-          "pos": "TE",
-          "proTeam": "NYJ",
+          "name": "Jacory Croskey-Merritt",
+          "pos": "RB",
+          "proTeam": "WSH",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1590,20 +1590,20 @@
           "proTeam": "CLE",
           "slot": "BE",
           "starter": false,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "name": "Saquon Barkley",
-          "pos": "RB",
-          "proTeam": "PHI",
-          "slot": "BE",
-          "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Tyler Allgeier",
           "pos": "RB",
           "proTeam": "ARI",
+          "slot": "BE",
+          "starter": false,
+          "injury": null
+        },
+        {
+          "name": "AJ Barner",
+          "pos": "TE",
+          "proTeam": "SEA",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1621,14 +1621,14 @@
       "bio": null,
       "record": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pointsFor": 1214.4,
-        "pointsAgainst": 1314.1,
-        "streakType": "WIN",
-        "streakLength": 2
+        "pointsFor": 1295.2,
+        "pointsAgainst": 1411.6,
+        "streakType": "LOSS",
+        "streakLength": 1
       },
-      "rank": 8,
+      "rank": 9,
       "roster": [
         {
           "name": "Jonathan Taylor",
@@ -1652,7 +1652,7 @@
           "proTeam": "LAR",
           "slot": "OP",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Javonte Williams",
@@ -1660,7 +1660,7 @@
           "proTeam": "DAL",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Ladd McConkey",
@@ -1676,7 +1676,7 @@
           "proTeam": "PHI",
           "slot": "TE",
           "starter": true,
-          "injury": "DOUBTFUL"
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Mike Evans",
@@ -1684,7 +1684,7 @@
           "proTeam": "SF",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Brandon Aubrey",
@@ -1748,7 +1748,7 @@
           "proTeam": "JAX",
           "slot": "BE",
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Jake Ferguson",
@@ -1756,7 +1756,7 @@
           "proTeam": "DAL",
           "slot": "BE",
           "starter": false,
-          "injury": "QUESTIONABLE"
+          "injury": "OUT"
         },
         {
           "name": "Michael Penix Jr.",
@@ -1764,7 +1764,7 @@
           "proTeam": "ATL",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "OUT"
         }
       ]
     },
@@ -1779,14 +1779,14 @@
       "bio": null,
       "record": {
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pointsFor": 1522.3,
-        "pointsAgainst": 1560,
+        "pointsFor": 1620,
+        "pointsAgainst": 1678.6,
         "streakType": "LOSS",
-        "streakLength": 2
+        "streakLength": 3
       },
-      "rank": 5,
+      "rank": 7,
       "roster": [
         {
           "name": "Bijan Robinson",
@@ -1909,9 +1909,9 @@
           "injury": null
         },
         {
-          "name": "Josh Cameron",
-          "pos": "WR",
-          "proTeam": "JAX",
+          "name": "Kaelon Black",
+          "pos": "RB",
+          "proTeam": "SF",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1928,15 +1928,15 @@
       "ownerHandle": null,
       "bio": null,
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "pointsFor": 1536.9,
-        "pointsAgainst": 1619.2,
-        "streakType": "LOSS",
+        "pointsFor": 1634.4,
+        "pointsAgainst": 1700,
+        "streakType": "WIN",
         "streakLength": 1
       },
-      "rank": 9,
+      "rank": 6,
       "roster": [
         {
           "name": "Jaxon Smith-Njigba",
@@ -1952,7 +1952,7 @@
           "proTeam": "DAL",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Omarion Hampton",
@@ -1976,7 +1976,7 @@
           "proTeam": "CLE",
           "slot": "TE",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Josh Jacobs",
@@ -1984,7 +1984,7 @@
           "proTeam": "GB",
           "slot": "RB",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Baker Mayfield",
@@ -2086,13 +2086,13 @@
       "ownerHandle": null,
       "bio": null,
       "record": {
-        "wins": 10,
+        "wins": 11,
         "losses": 2,
         "ties": 0,
-        "pointsFor": 1509.9,
-        "pointsAgainst": 1256.1,
+        "pointsFor": 1628.6,
+        "pointsAgainst": 1353.8,
         "streakType": "WIN",
-        "streakLength": 2
+        "streakLength": 3
       },
       "rank": 1,
       "roster": [
@@ -2110,7 +2110,7 @@
           "proTeam": "CHI",
           "slot": "OP",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "James Cook III",
@@ -2153,18 +2153,18 @@
           "injury": null
         },
         {
-          "name": "Dominic Zvada",
-          "pos": "K",
-          "proTeam": "NYG",
-          "slot": "K",
+          "name": "Seahawks D/ST",
+          "pos": "D/ST",
+          "proTeam": "SEA",
+          "slot": "D/ST",
           "starter": true,
           "injury": null
         },
         {
-          "name": "Cowboys D/ST",
-          "pos": "D/ST",
-          "proTeam": "DAL",
-          "slot": "D/ST",
+          "name": "Dominic Zvada",
+          "pos": "K",
+          "proTeam": "NYG",
+          "slot": "K",
           "starter": true,
           "injury": null
         },
@@ -2189,14 +2189,6 @@
           "pos": "RB",
           "proTeam": "CAR",
           "slot": "IR",
-          "starter": false,
-          "injury": null
-        },
-        {
-          "name": "Seahawks D/ST",
-          "pos": "D/ST",
-          "proTeam": "SEA",
-          "slot": "BE",
           "starter": false,
           "injury": null
         },
@@ -2231,6 +2223,14 @@
           "slot": "BE",
           "starter": false,
           "injury": null
+        },
+        {
+          "name": "Cowboys D/ST",
+          "pos": "D/ST",
+          "proTeam": "DAL",
+          "slot": "BE",
+          "starter": false,
+          "injury": null
         }
       ]
     },
@@ -2245,12 +2245,12 @@
       "bio": null,
       "record": {
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pointsFor": 1085.7,
-        "pointsAgainst": 1561.2,
+        "pointsFor": 1142.6,
+        "pointsAgainst": 1659.2,
         "streakType": "LOSS",
-        "streakLength": 2
+        "streakLength": 3
       },
       "rank": 10,
       "roster": [
@@ -2260,7 +2260,7 @@
           "proTeam": "WSH",
           "slot": "QB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Drake London",
@@ -2372,7 +2372,7 @@
           "proTeam": "PIT",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Xavier Hutchinson",
@@ -2394,13 +2394,13 @@
       "ownerHandle": null,
       "bio": null,
       "record": {
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1444.1,
-        "pointsAgainst": 1389.6,
-        "streakType": "LOSS",
-        "streakLength": 3
+        "pointsFor": 1593,
+        "pointsAgainst": 1491.9,
+        "streakType": "WIN",
+        "streakLength": 1
       },
       "rank": 4,
       "roster": [
@@ -2413,9 +2413,9 @@
           "injury": null
         },
         {
-          "name": "Kyren Williams",
+          "name": "Quinshon Judkins",
           "pos": "RB",
-          "proTeam": "LAR",
+          "proTeam": "CLE",
           "slot": "RB",
           "starter": true,
           "injury": null
@@ -2434,7 +2434,7 @@
           "proTeam": "GB",
           "slot": "WR",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Zach Charbonnet",
@@ -2493,12 +2493,12 @@
           "injury": null
         },
         {
-          "name": "Quinshon Judkins",
+          "name": "Kyren Williams",
           "pos": "RB",
-          "proTeam": "CLE",
+          "proTeam": "LAR",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "DK Metcalf",
@@ -2533,9 +2533,9 @@
           "injury": null
         },
         {
-          "name": "J.K. Dobbins",
-          "pos": "RB",
-          "proTeam": "FA",
+          "name": "Shedeur Sanders",
+          "pos": "QB",
+          "proTeam": "CLE",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -3350,48 +3350,79 @@
     },
     {
       "week": 13,
-      "status": "upcoming",
+      "status": "final",
       "isPlayoffs": false,
       "games": [
         {
           "home": {
             "teamId": 1,
-            "score": 0
+            "score": 98.02
           },
           "away": {
             "teamId": 9,
-            "score": 0
+            "score": 56.9
           },
-          "winner": null,
+          "winner": "home",
           "playoff": null
         },
         {
           "home": {
             "teamId": 3,
-            "score": 0
+            "score": 127.4
           },
           "away": {
             "teamId": 4,
-            "score": 0
+            "score": 157.72
           },
-          "winner": null,
+          "winner": "away",
           "playoff": null
         },
         {
           "home": {
             "teamId": 7,
-            "score": 0
+            "score": 97.48
           },
           "away": {
             "teamId": 5,
-            "score": 0
+            "score": 80.86
           },
-          "winner": null,
+          "winner": "home",
           "playoff": null
         },
         {
           "home": {
             "teamId": 2,
+            "score": 102.32
+          },
+          "away": {
+            "teamId": 10,
+            "score": 148.88
+          },
+          "winner": "away",
+          "playoff": null
+        },
+        {
+          "home": {
+            "teamId": 6,
+            "score": 97.7
+          },
+          "away": {
+            "teamId": 8,
+            "score": 118.64
+          },
+          "winner": "away",
+          "playoff": null
+        }
+      ]
+    },
+    {
+      "week": 14,
+      "status": "upcoming",
+      "isPlayoffs": true,
+      "games": [
+        {
+          "home": {
+            "teamId": 8,
             "score": 0
           },
           "away": {
@@ -3399,7 +3430,31 @@
             "score": 0
           },
           "winner": null,
-          "playoff": null
+          "playoff": "WINNERS_BRACKET"
+        },
+        {
+          "home": {
+            "teamId": 1,
+            "score": 0
+          },
+          "away": {
+            "teamId": 3,
+            "score": 0
+          },
+          "winner": null,
+          "playoff": "WINNERS_BRACKET"
+        },
+        {
+          "home": {
+            "teamId": 4,
+            "score": 0
+          },
+          "away": {
+            "teamId": 7,
+            "score": 0
+          },
+          "winner": null,
+          "playoff": "LOSERS_CONSOLATION_LADDER"
         },
         {
           "home": {
@@ -3407,11 +3462,23 @@
             "score": 0
           },
           "away": {
-            "teamId": 8,
+            "teamId": 2,
             "score": 0
           },
           "winner": null,
-          "playoff": null
+          "playoff": "LOSERS_CONSOLATION_LADDER"
+        },
+        {
+          "home": {
+            "teamId": 5,
+            "score": 0
+          },
+          "away": {
+            "teamId": 9,
+            "score": 0
+          },
+          "winner": null,
+          "playoff": "LOSERS_CONSOLATION_LADDER"
         }
       ]
     }
@@ -3549,6 +3616,17 @@
           "teamId": 9,
           "score": 72.3
         }
+      },
+      {
+        "week": 13,
+        "high": {
+          "teamId": 4,
+          "score": 157.72
+        },
+        "low": {
+          "teamId": 9,
+          "score": 56.9
+        }
       }
     ]
   },
@@ -3556,549 +3634,156 @@
     {
       "rank": 1,
       "teamId": 1,
-      "value": 92.5,
+      "value": 93.1,
       "note": null
     },
     {
       "rank": 2,
       "teamId": 8,
-      "value": 81.1,
+      "value": 87.5,
       "note": null
     },
     {
       "rank": 3,
       "teamId": 3,
-      "value": 78,
+      "value": 72.7,
       "note": null
     },
     {
       "rank": 4,
-      "teamId": 2,
-      "value": 64.7,
+      "teamId": 7,
+      "value": 68.8,
       "note": null
     },
     {
       "rank": 5,
-      "teamId": 6,
-      "value": 64,
+      "teamId": 10,
+      "value": 67.3,
       "note": null
     },
     {
       "rank": 6,
-      "teamId": 7,
-      "value": 61.9,
+      "teamId": 2,
+      "value": 64.5,
       "note": null
     },
     {
       "rank": 7,
-      "teamId": 5,
-      "value": 59.6,
+      "teamId": 4,
+      "value": 60.2,
       "note": null
     },
     {
       "rank": 8,
-      "teamId": 10,
-      "value": 59.1,
+      "teamId": 5,
+      "value": 59,
       "note": null
     },
     {
       "rank": 9,
-      "teamId": 4,
-      "value": 56.3,
+      "teamId": 6,
+      "value": 58.4,
       "note": null
     },
     {
       "rank": 10,
       "teamId": 9,
-      "value": 45.6,
+      "value": 40,
       "note": null
     }
   ],
   "transactions": [
     {
-      "id": "2e664ff6-b5ee-47a8-9b18-4e362e774c90",
-      "date": "2026-12-03T12:30:25.841Z",
+      "id": "acd0bf0a-f2d5-4a32-9ded-65bf5c387ae2",
+      "date": "2026-12-08T18:41:54.672Z",
       "type": "ROSTER",
-      "teamId": 6,
+      "teamId": 4,
       "bidAmount": 0,
       "items": [
         {
           "type": "LINEUP",
-          "playerId": 4567750,
+          "playerId": 4432665,
           "fromTeamId": null,
           "toTeamId": null
         },
         {
           "type": "LINEUP",
-          "playerId": 4428331,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "f1888c2c-6f08-4284-9fb8-080fb3b5ef93",
-      "date": "2026-12-03T12:29:20.826Z",
-      "type": "ROSTER",
-      "teamId": 6,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 3912547,
+          "playerId": 4038941,
           "fromTeamId": null,
           "toTeamId": null
         },
         {
           "type": "LINEUP",
-          "playerId": 3139477,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "7808038c-27dd-4f65-b1db-08c985ada443",
-      "date": "2026-12-03T12:29:00.327Z",
-      "type": "FREEAGENT",
-      "teamId": 6,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "ADD",
-          "playerId": 4879194,
-          "fromTeamId": null,
-          "toTeamId": 6
-        },
-        {
-          "type": "DROP",
-          "playerId": -16002,
-          "fromTeamId": 6,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "b3e6f1f4-e36c-4d3e-a90f-cc95cbced0e1",
-      "date": "2026-12-03T12:28:41.020Z",
-      "type": "ROSTER",
-      "teamId": 6,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 3912547,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "d880b185-534d-4fdf-8b9f-91d6ccf3473c",
-      "date": "2026-12-03T12:27:06.531Z",
-      "type": "ROSTER",
-      "teamId": 6,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "DROP",
-          "playerId": 3122840,
-          "fromTeamId": 6,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "692fbd11-17df-4601-8265-f63cb3415913",
-      "date": "2026-12-03T12:26:10.738Z",
-      "type": "ROSTER",
-      "teamId": 6,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4832955,
+          "playerId": 4036378,
           "fromTeamId": null,
           "toTeamId": null
         },
         {
           "type": "LINEUP",
-          "playerId": 4567048,
+          "playerId": 4576297,
           "fromTeamId": null,
           "toTeamId": null
         }
       ]
     },
     {
-      "id": "199728f2-46d9-4730-9571-1857d5f90e78",
-      "date": "2026-12-03T12:04:56.784Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4426385,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4711533,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "96dc9c73-e05c-4ede-b92a-f5ceae7e62ee",
-      "date": "2026-12-03T12:04:17.334Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4258173,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4688380,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "a09916bd-dfc2-4ca9-8338-6f11939eff91",
-      "date": "2026-12-03T12:03:40.713Z",
-      "type": "FREEAGENT",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "ADD",
-          "playerId": 4688380,
-          "fromTeamId": null,
-          "toTeamId": 10
-        },
-        {
-          "type": "DROP",
-          "playerId": 3917315,
-          "fromTeamId": 10,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "352c8de4-d960-4041-bacb-3c7cec0e224f",
-      "date": "2026-12-02T20:09:02.522Z",
+      "id": "54db897f-2e97-41c6-96b4-5c98a4ceb7a5",
+      "date": "2026-12-08T14:55:25.574Z",
       "type": "ROSTER",
       "teamId": 2,
       "bidAmount": 0,
       "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4361370,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
         {
           "type": "LINEUP",
           "playerId": 4360698,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "f56ee0ad-1115-4bda-a167-d54f7dc5d97b",
-      "date": "2026-12-02T20:09:00.187Z",
-      "type": "FREEAGENT",
-      "teamId": 1,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "ADD",
-          "playerId": 4689936,
-          "fromTeamId": null,
-          "toTeamId": 1
-        },
-        {
-          "type": "DROP",
-          "playerId": 4571557,
-          "fromTeamId": 1,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "b39a209a-a2f1-4e62-b4a4-92f983d88b9f",
-      "date": "2026-12-02T20:08:22.609Z",
-      "type": "ROSTER",
-      "teamId": 1,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4596448,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4432620,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4241416,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 3126486,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4882093,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "5d861d2e-08b3-4970-9f36-66d4fe6a0a67",
-      "date": "2026-12-02T12:39:55.625Z",
-      "type": "ROSTER",
-      "teamId": 7,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4433970,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 3052587,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "f90f2dd5-8d5c-46c5-940c-ed01cbe309f5",
-      "date": "2026-12-02T12:39:19.563Z",
-      "type": "ROSTER",
-      "teamId": 7,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4047365,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 3043078,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "5e491a15-12f3-4cef-b543-80efcb5bccf1",
-      "date": "2026-12-02T08:11:27.964Z",
-      "type": "WAIVER",
-      "teamId": 2,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "ADD",
-          "playerId": 4360698,
-          "fromTeamId": null,
-          "toTeamId": 2
-        },
-        {
-          "type": "DROP",
-          "playerId": 4723820,
-          "fromTeamId": 2,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "fa8e3ed6-e849-4487-8248-50547a843f0c",
-      "date": "2026-12-02T02:43:43.960Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4701936,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4258173,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "57d61c67-13c1-4648-8652-11a3721509a7",
-      "date": "2026-12-02T02:43:38.959Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4701936,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4426385,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "1961ecb2-6c28-45e5-8b7c-65961371c659",
-      "date": "2026-12-02T02:43:11.732Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4426385,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4047650,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "0e166037-cd42-4da2-b87f-b1aa02e97749",
-      "date": "2026-12-02T02:42:36.237Z",
-      "type": "ROSTER",
-      "teamId": 10,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": -16025,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": -16030,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "6d913f12-bf59-49c3-ad73-77c78500cd34",
-      "date": "2026-12-02T02:03:48.136Z",
-      "type": "ROSTER",
-      "teamId": 2,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4035538,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4685512,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "abaa7966-63f8-49e7-9ea3-f7b276087950",
-      "date": "2026-12-02T02:03:44.949Z",
-      "type": "ROSTER",
-      "teamId": 2,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4685512,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4361370,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "9eedba3b-9237-4de4-818a-025e123d5d85",
-      "date": "2026-12-02T02:03:42.314Z",
-      "type": "ROSTER",
-      "teamId": 2,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4361370,
-          "fromTeamId": null,
-          "toTeamId": null
-        },
-        {
-          "type": "LINEUP",
-          "playerId": 4241478,
-          "fromTeamId": null,
-          "toTeamId": null
-        }
-      ]
-    },
-    {
-      "id": "0fa811ff-6c81-494a-8253-1d26c4f3e4af",
-      "date": "2026-12-02T02:03:16.821Z",
-      "type": "ROSTER",
-      "teamId": 2,
-      "bidAmount": 0,
-      "items": [
-        {
-          "type": "LINEUP",
-          "playerId": 4361741,
           "fromTeamId": null,
           "toTeamId": null
         },
         {
           "type": "LINEUP",
           "playerId": 4837248,
+          "fromTeamId": null,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "9ead7516-d74d-449b-93f7-b670ac1f1f8d",
+      "date": "2026-12-08T14:03:13.022Z",
+      "type": "ROSTER",
+      "teamId": 8,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "LINEUP",
+          "playerId": 4426388,
+          "fromTeamId": null,
+          "toTeamId": null
+        },
+        {
+          "type": "LINEUP",
+          "playerId": 4429615,
+          "fromTeamId": null,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "411cb79a-f435-4c44-a961-5fb1068f6c77",
+      "date": "2026-12-08T12:48:09.588Z",
+      "type": "ROSTER",
+      "teamId": 10,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "LINEUP",
+          "playerId": 4685702,
+          "fromTeamId": null,
+          "toTeamId": null
+        },
+        {
+          "type": "LINEUP",
+          "playerId": 4430737,
           "fromTeamId": null,
           "toTeamId": null
         }
