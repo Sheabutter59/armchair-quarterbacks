@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:38:06.794Z",
+  "generatedAt": "2026-12-10T03:20:21.499Z",
   "season": 2026,
   "league": {
     "id": "1670450262",
@@ -1202,7 +1202,7 @@
           "proTeam": "PHI",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "David Montgomery",
@@ -1210,7 +1210,7 @@
           "proTeam": "HOU",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "INJURY_RESERVE"
         },
         {
           "name": "Fernando Mendoza",
@@ -1258,7 +1258,7 @@
           "proTeam": "NYG",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Rome Odunze",
@@ -1274,7 +1274,7 @@
           "proTeam": "SEA",
           "slot": "BE",
           "starter": false,
-          "injury": "OUT"
+          "injury": "INJURY_RESERVE"
         },
         {
           "name": "Alvin Kamara",
@@ -1328,7 +1328,7 @@
           "proTeam": "CIN",
           "slot": "QB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Christian McCaffrey",
@@ -1526,7 +1526,7 @@
           "proTeam": "GB",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Jordan Love",
@@ -1590,7 +1590,7 @@
           "proTeam": "CLE",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Tyler Allgeier",
@@ -1652,7 +1652,7 @@
           "proTeam": "LAR",
           "slot": "OP",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "Javonte Williams",
@@ -1684,7 +1684,7 @@
           "proTeam": "SF",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Brandon Aubrey",
@@ -1716,7 +1716,7 @@
           "proTeam": "CHI",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Michael Pittman Jr.",
@@ -1764,7 +1764,7 @@
           "proTeam": "ATL",
           "slot": "BE",
           "starter": false,
-          "injury": "OUT"
+          "injury": "INJURY_RESERVE"
         }
       ]
     },
@@ -1947,17 +1947,9 @@
           "injury": null
         },
         {
-          "name": "CeeDee Lamb",
-          "pos": "WR",
-          "proTeam": "DAL",
-          "slot": "WR",
-          "starter": true,
-          "injury": "QUESTIONABLE"
-        },
-        {
-          "name": "Omarion Hampton",
+          "name": "Derrick Henry",
           "pos": "RB",
-          "proTeam": "LAC",
+          "proTeam": "BAL",
           "slot": "RB",
           "starter": true,
           "injury": null
@@ -1976,7 +1968,7 @@
           "proTeam": "CLE",
           "slot": "TE",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Josh Jacobs",
@@ -1984,13 +1976,21 @@
           "proTeam": "GB",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Baker Mayfield",
           "pos": "QB",
           "proTeam": "TB",
           "slot": "OP",
+          "starter": true,
+          "injury": null
+        },
+        {
+          "name": "Courtland Sutton",
+          "pos": "WR",
+          "proTeam": "DEN",
+          "slot": "WR",
           "starter": true,
           "injury": null
         },
@@ -2011,9 +2011,17 @@
           "injury": null
         },
         {
-          "name": "Derrick Henry",
+          "name": "CeeDee Lamb",
+          "pos": "WR",
+          "proTeam": "DAL",
+          "slot": "BE",
+          "starter": false,
+          "injury": "QUESTIONABLE"
+        },
+        {
+          "name": "Omarion Hampton",
           "pos": "RB",
-          "proTeam": "BAL",
+          "proTeam": "LAC",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -2065,14 +2073,6 @@
           "slot": "BE",
           "starter": false,
           "injury": "QUESTIONABLE"
-        },
-        {
-          "name": "Courtland Sutton",
-          "pos": "WR",
-          "proTeam": "DEN",
-          "slot": "BE",
-          "starter": false,
-          "injury": null
         }
       ]
     },
@@ -2110,7 +2110,7 @@
           "proTeam": "CHI",
           "slot": "OP",
           "starter": true,
-          "injury": "QUESTIONABLE"
+          "injury": null
         },
         {
           "name": "James Cook III",
@@ -2332,7 +2332,7 @@
           "proTeam": "ATL",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Tyler Shough",
@@ -2418,7 +2418,7 @@
           "proTeam": "CLE",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Sam LaPorta",
@@ -2434,7 +2434,7 @@
           "proTeam": "GB",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Zach Charbonnet",
@@ -3693,6 +3693,48 @@
     }
   ],
   "transactions": [
+    {
+      "id": "719a596b-72fd-41fd-8bf2-edca0af9f020",
+      "date": "2026-12-09T16:28:27.091Z",
+      "type": "ROSTER",
+      "teamId": 7,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "LINEUP",
+          "playerId": 4685382,
+          "fromTeamId": null,
+          "toTeamId": null
+        },
+        {
+          "type": "LINEUP",
+          "playerId": 3043078,
+          "fromTeamId": null,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "496ad48b-5e28-4ab4-9443-a2ae5db32123",
+      "date": "2026-12-09T16:28:14.977Z",
+      "type": "ROSTER",
+      "teamId": 7,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "LINEUP",
+          "playerId": 3128429,
+          "fromTeamId": null,
+          "toTeamId": null
+        },
+        {
+          "type": "LINEUP",
+          "playerId": 4241389,
+          "fromTeamId": null,
+          "toTeamId": null
+        }
+      ]
+    },
     {
       "id": "acd0bf0a-f2d5-4a32-9ded-65bf5c387ae2",
       "date": "2026-12-08T18:41:54.672Z",
