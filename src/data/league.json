@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:00:05.078Z",
+  "generatedAt": "2026-12-16T21:14:32.074Z",
   "season": 2026,
   "league": {
     "id": "1670450262",
@@ -1036,7 +1036,7 @@
           "proTeam": "TB",
           "slot": "OP",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Parker Washington",
@@ -1221,17 +1221,17 @@
           "injury": null
         },
         {
-          "name": "Chargers D/ST",
+          "name": "Packers D/ST",
           "pos": "D/ST",
-          "proTeam": "LAC",
+          "proTeam": "GB",
           "slot": "D/ST",
           "starter": true,
           "injury": null
         },
         {
-          "name": "RJ Harvey",
+          "name": "Sean Tucker",
           "pos": "RB",
-          "proTeam": "DEN",
+          "proTeam": "TB",
           "slot": "RB",
           "starter": true,
           "injury": null
@@ -1288,6 +1288,14 @@
           "name": "Joe Milton III",
           "pos": "QB",
           "proTeam": "PHI",
+          "slot": "BE",
+          "starter": false,
+          "injury": null
+        },
+        {
+          "name": "RJ Harvey",
+          "pos": "RB",
+          "proTeam": "DEN",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -1368,7 +1376,7 @@
           "proTeam": "MIN",
           "slot": "TE",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Steelers D/ST",
@@ -1668,7 +1676,7 @@
           "proTeam": "TEN",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Broncos D/ST",
@@ -1890,7 +1898,7 @@
           "proTeam": "GB",
           "slot": "BE",
           "starter": false,
-          "injury": "OUT"
+          "injury": "INJURY_RESERVE"
         },
         {
           "name": "Jordyn Tyson",
@@ -2308,7 +2316,7 @@
           "proTeam": "WSH",
           "slot": "RB",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Adonai Mitchell",
@@ -2324,7 +2332,7 @@
           "proTeam": "ATL",
           "slot": "BE",
           "starter": false,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Tyler Shough",
@@ -2493,14 +2501,6 @@
           "injury": "QUESTIONABLE"
         },
         {
-          "name": "DK Metcalf",
-          "pos": "WR",
-          "proTeam": "PIT",
-          "slot": "BE",
-          "starter": false,
-          "injury": null
-        },
-        {
           "name": "Jalen Coker",
           "pos": "WR",
           "proTeam": "CAR",
@@ -2514,20 +2514,28 @@
           "proTeam": "MIA",
           "slot": "BE",
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "QUESTIONABLE"
         },
         {
-          "name": "Jaguars D/ST",
-          "pos": "D/ST",
+          "name": "Shedeur Sanders",
+          "pos": "QB",
+          "proTeam": "CLE",
+          "slot": "BE",
+          "starter": false,
+          "injury": null
+        },
+        {
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
           "proTeam": "JAX",
           "slot": "BE",
           "starter": false,
           "injury": null
         },
         {
-          "name": "Shedeur Sanders",
+          "name": "Spencer Rattler",
           "pos": "QB",
-          "proTeam": "CLE",
+          "proTeam": "NO",
           "slot": "BE",
           "starter": false,
           "injury": null
@@ -3696,6 +3704,105 @@
     }
   ],
   "transactions": [
+    {
+      "id": "7ab1af88-4d24-4af5-be2a-e0d56f128daf",
+      "date": "2026-12-16T20:38:16.657Z",
+      "type": "ROSTER",
+      "teamId": 2,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "LINEUP",
+          "playerId": 4568490,
+          "fromTeamId": null,
+          "toTeamId": null
+        },
+        {
+          "type": "LINEUP",
+          "playerId": 4430871,
+          "fromTeamId": null,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "e895708d-5ded-40ed-9666-5e3a8891677f",
+      "date": "2026-12-16T20:32:25.453Z",
+      "type": "FREEAGENT",
+      "teamId": 2,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerId": 4430871,
+          "fromTeamId": null,
+          "toTeamId": 2
+        }
+      ]
+    },
+    {
+      "id": "1184043c-d770-4722-8dbf-0a4e01115dba",
+      "date": "2026-12-16T11:05:59.764Z",
+      "type": "FREEAGENT",
+      "teamId": 10,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerId": 4426339,
+          "fromTeamId": null,
+          "toTeamId": 10
+        },
+        {
+          "type": "DROP",
+          "playerId": -16030,
+          "fromTeamId": 10,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "3ada49de-bd3b-4455-83d6-37fdd80a08ec",
+      "date": "2026-12-16T08:52:11.860Z",
+      "type": "WAIVER",
+      "teamId": 2,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerId": -16009,
+          "fromTeamId": null,
+          "toTeamId": 2
+        },
+        {
+          "type": "DROP",
+          "playerId": -16024,
+          "fromTeamId": 2,
+          "toTeamId": null
+        }
+      ]
+    },
+    {
+      "id": "47f14bfc-91e2-4771-84da-bf3c29fd01a9",
+      "date": "2026-12-16T08:52:11.860Z",
+      "type": "WAIVER",
+      "teamId": 10,
+      "bidAmount": 0,
+      "items": [
+        {
+          "type": "ADD",
+          "playerId": 4882093,
+          "fromTeamId": null,
+          "toTeamId": 10
+        },
+        {
+          "type": "DROP",
+          "playerId": 4047650,
+          "fromTeamId": 10,
+          "toTeamId": null
+        }
+      ]
+    },
     {
       "id": "b8f05c25-dfdd-4f1b-b23a-a7096f063f5c",
       "date": "2026-12-15T23:30:08.762Z",
