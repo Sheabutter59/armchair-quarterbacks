@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:09:49.556Z",
+  "generatedAt": "2026-12-30T19:43:52.860Z",
   "season": 2026,
   "league": {
     "id": "1670450262",
@@ -1376,7 +1376,7 @@
           "proTeam": "WSH",
           "slot": "WR",
           "starter": true,
-          "injury": null
+          "injury": "QUESTIONABLE"
         },
         {
           "name": "Steelers D/ST",
@@ -1890,7 +1890,7 @@
           "proTeam": "CHI",
           "slot": "BE",
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "name": "Sam Darnold",
@@ -2064,7 +2064,7 @@
           "proTeam": "NYG",
           "slot": "BE",
           "starter": false,
-          "injury": "DOUBTFUL"
+          "injury": "OUT"
         },
         {
           "name": "Brenton Strange",
